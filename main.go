@@ -158,7 +158,9 @@ func main() {
 	//form(router)
 	//strAndForm(router)
 	//queryMap(router)
+	//TestRes(router)
 	//TestLogin(router)
+	TestValidator(router)
 
 	router.Run()
 }
